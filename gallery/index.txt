@@ -2,7 +2,7 @@ boltgun2-card.jpg	a275eacbbe79dde6574f2b27ea8e3ea21e2ea689
 boltgun2-gameplay.jpg	6b5ddd00f88b877a9ef26764f2a1f0a392c87e36
 boltgun2-stream.jpg	a7bf49447a372107947837a99fee91b591352116
 boltgun2-title.jpg	46282fa39d901899d4f0c434c25b5fc54ed5403b
-coming-soon.txt	7181fcdc9535b8e1d85377235e8c19e99fb15061
+coming-soon.txt	f67a62ecfeb7cb547d0b6079cb64e2abfa034e6a
 descent-card.jpg	a50963ab178949f68285d7633471c7d834ce7c62
 descent-gameplay.jpg	37189aba5c0a82509de825a9ec6755e513b1efe9
 descent-stream.jpg	416eff3d606d4ec98e9c410ff1eba1903f9378fd
@@ -46,8 +46,8 @@ swe1r-stream.jpg	bce4fb0fa5b6b939a11b156f4ea6fa6545647cf3
 swe1r-title.jpg	eadfbc4d7ba9ca78f58e047616343cea7ac59900
 swrc-card.jpg	da748d8ff3ad58455a65c1e22aacf5389d40b9f3
 swrc-title.jpg	74be23fe940939829541be318aa3efc42022d5bb
-tron2-card.jpg	2298d0c905e280d5654477258d75d53f3b90bcea
-tron2-title.jpg	eeb094bf311d8ade34c55a5204f915fb23e1be33
+tron-card.jpg	cc57573332846a943fcfbd16c24c2bf360917afb
+tron-title.jpg	6e82180cc2cd563dc42a900b002844f02b4ab7b2
 unrealgold-card.jpg	c2567491948592b0f9817589e9a95300628c9707
 unrealgold-title.jpg	3a153a2c632ffd2b10fe60f817b4d23ba75b0dfe
 ut99-card.jpg	944edc4ec2a92796c5902ec9c7b97ea6a8400e3b

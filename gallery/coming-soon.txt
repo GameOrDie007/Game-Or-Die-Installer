@@ -2,6 +2,6 @@
 #   id | name | a line about it | a video link (optional)
 # Pictures: <id>-title.jpg (and <id>-card.jpg for the list) in this folder.
 # A game drops off this list by itself once its release is out.
-swrc | Republic Commando VR | Star Wars Republic Commando (2005) in your headset: the gun in your hand, the commando's own hands doing the reloads, and the helmet HUD in stereo.
-doomvr | Doom VR | Doom, Doom II and the rest of the Doom family on PC VR, Quest 3 and Steam Frame, with the guns in your hands. It finds the Doom games you own and sets every one of them up.
-goldeneye | GoldenEye 007 VR | GoldenEye 007 (1997) in your headset: the whole campaign with the guns in your hands, and online matches with bots on our servers.
+swrc | Republic Commando VR | Delta Squad, reporting for duty. The complete PC campaign with the squad tactics, the DC-17m, and the corridors that made it one of the best Star Wars shooters.
+doomvr | Doom VR | The Godfather of First person shooters. Play the Ultimate version of Doom, including Doom II, Doom 64, Heretic, Hexen, Strife, and over a dozen of the most popular megawads and mods, including the Brutal Dooms and MyHouse.
+goldeneye | GoldenEye 007 VR | The N64 classic, rebuilt from source. Full missions, cheats, multiplayer, and every map that still gets brought up in arguments about the greatest multiplayer games of all time. Now with BOTS like Perfect Dark had!

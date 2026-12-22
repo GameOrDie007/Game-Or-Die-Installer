@@ -4,6 +4,8 @@ One download for every Game Or Die VR mod. Pick a game, press **INSTALL**, then 
 
 **[Download Game Or Die Installer](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/Game.Or.Die.Installer.exe)**
 
+On Linux? **[Get the Linux beta](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/tag/linux-v1.0.0-beta1)**
+
 ## Installing
 
 1. Download the installer and double click it. There is nothing to unzip.
@@ -27,6 +29,13 @@ Wi-Fi debugging back on when the Quest starts. **stop using Wi-Fi** removes it a
 
 The installer keeps itself up to date and shows **UPDATE** when a game has a new version. Your
 saves and settings are kept through every update and uninstall.
+
+## Linux (beta)
+
+The [Linux version](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/tag/linux-v1.0.0-beta1) installs the games for PC VR through
+Proton and adds them to your Steam library. It also puts games on a Quest 3 or a Steam Frame.
+PC VR on Linux has not been tested on a real Linux gaming PC with a headset yet, so please tell me
+how it goes. The download page says what you need and how to send logs.
 
 ## The games
 

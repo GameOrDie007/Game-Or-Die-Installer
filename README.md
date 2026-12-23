@@ -23,9 +23,10 @@ A game that runs from one file you own (the N64 Racer's cartridge file) asks for
 **PC** button beside **PC VR**, for playing with no headset.
 
 Games with a Quest 3 or Steam Frame version have tabs for those too. The Quest installs over the
-USB cable the first time; after that, **use Wi-Fi, no cable** lets the installer reach it over your
-network, restarts included. It puts a small helper on your Quest, Game Or Die Wi-Fi, which turns
-Wi-Fi debugging back on when the Quest starts. **stop using Wi-Fi** removes it again.
+USB cable the first time; after that, Wi-Fi turns on by itself and the installer reaches your Quest
+over your network, restarts included. It puts a small helper on your Quest, Game Or Die Wi-Fi, which
+turns Wi-Fi debugging back on when the Quest starts. **stop using Wi-Fi** removes it again and keeps
+it off for that Quest.
 
 The installer keeps itself up to date and shows **UPDATE** when a game has a new version. Your
 saves and settings are kept through every update and uninstall.
